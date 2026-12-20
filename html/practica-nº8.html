@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-node-20260304092435XSQJWR">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v3.0.1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="license" type="text/html" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<title>Práctica Nº8 | Robótica 3er. Ciclo.</title>
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><script src="../libs/exe_effects/exe_effects.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="../libs/exe_effects/exe_effects.css">
+<script src="../idevices/text/text.js"> </script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css">
+<script src="../theme/style.js"> </script><link rel="stylesheet" href="../theme/style.css">
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+</head>
+<body class="exe-export exe-web-site" lang="es">
+<script>document.body.className+=" js"</script><div class="exe-content exe-export pre-js siteNav-hidden"> <nav id="siteNav"> <ul> <li> <a href="../index.html" class="main-node no-ch">Introducción.</a>
+</li>
+<li> <a href="../html/bloque-1.html" class="daddy">Bloque 1</a><ul class="other-section"> <li> <a href="../html/pensamiento-computacional.html" class="no-ch">Pensamiento Computacional.</a>
+</li>
+</ul>
+</li>
+<li class="current-page-parent"> <a href="../html/bloque-2.html" class="daddy">Bloque 2</a><ul> <li class="current-page-parent"> <a href="../html/microbit.html" class="daddy">Micro:Bit</a><ul> <li> <a href="../html/practica-n%C2%BA1.html" class="no-ch">Práctica Nº1</a>
+</li>
+<li> <a href="../html/practica-n%C2%BA2.html" class="no-ch">Práctica Nº2</a>
+</li>
+<li> <a href="../html/practica-n%C2%BA3.html" class="no-ch">Práctica Nº3</a>
+</li>
+<li> <a href="../html/practica-n%C2%BA4.html" class="no-ch">Práctica Nº4</a>
+</li>
+<li> <a href="../html/practica-n%C2%BA5.html" class="no-ch">Práctica Nº5</a>
+</li>
+<li> <a href="../html/practica-n%C2%BA6.html" class="no-ch">Práctica Nº6</a>
+</li>
+<li> <a href="../html/practica-n%C2%BA7.html" class="no-ch">Práctica Nº7</a>
+</li>
+<li class="active"> <a href="../html/practica-n%C2%BA8.html" class="active no-ch">Práctica Nº8</a>
+</li>
+<li> <a href="../html/practica-n%C2%BA9.html" class="no-ch">Práctica Nº9</a>
+</li>
+<li> <a href="../html/practica-n%C2%BA10.html" class="no-ch">Práctica Nº10</a>
+</li>
+<li> <a href="../html/recursos.html" class="no-ch">Recursos</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/maqueen.html" class="no-ch">Maqueen</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/bloque-3.html" class="daddy">Bloque 3</a><ul class="other-section"> <li> <a href="../html/impresion-3d.html" class="no-ch">Impresión 3D</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/creditos.html" class="no-ch">Créditos</a>
+</li>
+<li> <a href="../html/recursos-propios.html" class="no-ch">Recursos propios.</a>
+</li>
+</ul></nav><main id="20260304092435XSQJWR" class="page"> <header id="header-20260304092435XSQJWR" class="main-header"> <div class="package-header"><h1 class="package-title">Robótica 3er. Ciclo.</h1></div>
+<div class="page-header"><h2 class="page-title">Práctica Nº8</h2></div></header><div id="page-content-20260304092435XSQJWR" class="page-content"> <article id="20260304092435IABJSP" class="box"> <header class="box-head"> <div class="box-icon exe-icon"> <img src="../theme/icons/activity.png" alt="">
+</div>
+<h1 class="box-title">8. Contador de aplausos.</h1>
+<button class="box-toggle box-toggle-on" title="Ocultar/Mostrar contenido"> <span>Ocultar/Mostrar contenido</span></button></header><div class="box-content"> <div id="20260213190212LZKHUH" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json"><div class="exe-text"><div class="exe-fx exe-tabs">
+<h2>Actividad</h2>
+<p>Programa la micro:bit para que:</p>
+<ul>
+<li>Cuente cuántos aplausos detecta y muestre el total en la pantalla.</li>
+</ul>
+<h2>Instrucciones</h2>
+<p><strong>1. Crea el Bucle Continuo:</strong></p>
+<ul>
+<li>Ve a la categoría <span style="background-color: #1e90ff; color: #ffffff;"><strong>Básico</strong></span> y arrastra el bloque <em><span style="color: #1e90ff;">para siempre</span></em> al área de trabajo.</li>
+<li>Este bloque asegura que el programa esté funcionando continuamente mientras la micro <br />está encendida.</li>
+</ul>
+<p><strong>2. Añade una Condición para Detectar el Sonido:</strong></p>
+<ul>
+<li>Dentro del bloque <span style="color: #1e90ff;">para siempre</span>, arrastra el bloque <span style="color: #24a5a6;">si...entonces</span> de la categoría <span style="color: #ffffff; background-color: #24a5a6;"><strong>Lógica</strong></span>.</li>
+<li>Este bloque permite ejecutar acciones solo cuando se cumple una condición específica.<br /><strong></strong></li>
+</ul>
+<p><strong>3. Configura la Condición del Nivel de Sonido:</strong></p>
+<ul>
+<li>Haz clic en el espacio vacío del bloque <span style="color: #24a5a6;">si...entonces</span>.</li>
+<li>Desde la categoría <span style="color: #ffffff; background-color: #d400d4;">Entrada</span>, arrastra el bloque <em><span style="color: #d400d4;">nivel de sonido</span></em> y combínalo con el <em><span style="color: #24a5a6;">operador ></span></em> de la categoría <span style="color: #ffffff;"><strong><span style="background-color: #24a5a6;">Lógica</span></strong></span>.</li>
+<li>Configura la comparación como <span style="color: #24a5a6;">nivel de sonido > 150</span>. Esto significa que el programa detectará un sonido fuerte, como un aplauso.</li>
+</ul>
+<p><strong>4. Crea una Variable para Contar los Aplausos:</strong></p>
+<ul>
+<li>Ve a la categoría <span style="background-color: #d31a44;"><strong><span style="color: #ffffff;">Variables</span></strong></span> y selecciona "<span style="color: #d31a44;"><em>Crear una variable</em></span>". Llámala <span style="color: #d31a44;"><strong>aplausos</strong></span>.</li>
+<li>Usa el bloque <em><span style="color: #d31a44;">cambiar aplausos por 1</span></em> y colócalo dentro del bloque <span style="color: #24a5a6;">si...entonces</span>.</li>
+<li>Esto aumentará el contador aplausos en 1 cada vez que se detecte un aplauso.</li>
+</ul>
+<p><strong>5. Muestra el Número de Aplausos:</strong></p>
+<ul>
+<li>A continuación, en el bloque <span style="color: #24a5a6;">si...entonces</span>, agrega el bloque mostrar número de la categoría <span style="color: #ffffff;"><strong><span style="background-color: #1e90ff;">Básico</span></strong></span>.</li>
+<li>Selecciona la variable aplausos para que la pantalla LED muestre el número total acumulado.<strong style="font-size: 15.96px;"></strong></li>
+</ul>
+<p><strong style="font-size: 15.96px;">6. Evita Detecciones Repetidas:</strong></p>
+<ul>
+<li>Dentro del bloque <em><span style="color: #24a5a6;">si...entonces</span></em>, añade desde la categoría <span style="color: #ffffff; background-color: #1e90ff;"><strong>Básico</strong></span> un bloque <em><span style="color: #1e90ff;">pausa (ms)</span></em> y configúralo en <span style="color: #1e90ff;">500 ms</span> (medio segundo). Esto previene que un solo aplauso se detecte múltiples veces debido a su duración.</li>
+</ul>
+<h2>Bloques Necesarios</h2>
+<p><span style="background-color: #1e90ff; color: #ffffff;"><strong>Básico</strong></span> > <em><span style="color: #1e90ff;">por siempre</span></em><br /><span style="color: #ffffff; background-color: #24a5a6;"><strong></strong></span></p>
+<p><span style="color: #ffffff; background-color: #24a5a6;"><strong>Lógica</strong></span> > <em><span style="color: #24a5a6;">si...entonces</span></em><br /><span style="color: #ffffff; background-color: #d400d4;"><strong></strong></span></p>
+<p><span style="color: #ffffff; background-color: #d400d4;"><strong>Entrada</strong></span> ><em> <span style="color: #d400d4;">nivel de sonido</span></em><br /><span style="color: #ffffff; background-color: #d31a44;"><strong></strong></span></p>
+<p><span style="color: #ffffff; background-color: #d31a44;"><strong>Variables</strong></span> ><em> <span style="color: #d31a44;">crear variable</span> ("<span style="color: #d31a44;">aplausos</span>")</em><br /><span style="color: #ffffff; background-color: #1e90ff;"><strong></strong></span></p>
+<p><span style="color: #ffffff; background-color: #1e90ff;"><strong>Básico</strong></span> > <em><span style="color: #1e90ff;">mostrar número</span></em></p>
+</div></div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbackbutton" value="Mostrar Respuesta" /></div><div class="feedback js-feedback js-hidden"><p><img src="../content/resources/20260213190212LZKHUH/Screenshot_2024-11-17_at_18.23.42.png" alt="" width="800" height="321" style="display: block; margin-left: auto; margin-right: auto;" /></p></div></div>
+</div></article>
+</div></main><div class="nav-buttons"> <a href="../html/practica-n%C2%BA7.html" title="Anterior" class="nav-button nav-button-left"> <span>Anterior</span></a><a href="../html/practica-n%C2%BA9.html" title="Siguiente" class="nav-button nav-button-right"> <span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class="cc cc-by-sa"> <p> <span class="license-label">Licencia: </span><a href="https://creativecommons.org/licenses/by-sa/4.0/" class="license">creative commons: attribution - share alike 4.0</a></p>
+</div>
+</div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(nueva ventana)</span></span></a></p>
+</body>
+</html>
